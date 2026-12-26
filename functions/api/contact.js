@@ -1,3 +1,6 @@
+import { readJson } from '../_lib/read-json.js';
+import { recordInquiry } from '../_lib/metrics.js';
+
 const JSON_HEADERS = {
   'Content-Type': 'application/json; charset=utf-8',
   'Cache-Control': 'no-store',
@@ -19,34 +22,6 @@ const FIELD_LIMITS = {
 
 const MAX_BODY_BYTES = 32_000;
 const UPSTREAM_TIMEOUT_MS = 8_000;
-
-async function readJson(request) {
-  if (Number(request.headers.get('Content-Length')) > MAX_BODY_BYTES) {
-    throw new RangeError('payload_too_large');
-  }
-  const reader = request.body?.getReader();
-  if (!reader) throw new SyntaxError('invalid_json');
-  const chunks = [];
-  let size = 0;
-  try {
-    while (true) {
-      const { done, value } = await reader.read();
-      if (done) break;
-      size += value.byteLength;
-      if (size > MAX_BODY_BYTES) {
-        void reader.cancel().catch(() => {});
-        throw new RangeError('payload_too_large');
-      }
-      chunks.push(value);
-    }
-  } finally {
-    reader.releaseLock();
-  }
-  const bytes = new Uint8Array(size);
-  let offset = 0;
-  for (const chunk of chunks) { bytes.set(chunk, offset); offset += chunk.byteLength; }
-  return JSON.parse(new TextDecoder().decode(bytes));
-}
 
 function json(body, status = 200) {
   return new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
@@ -166,7 +141,7 @@ export async function onRequestPost({ request, env }) {
 
   let input;
   try {
-    input = await readJson(request);
+    input = await readJson(request, MAX_BODY_BYTES);
   } catch (error) {
     if (error instanceof RangeError) return json({ ok: false, error: 'payload_too_large' }, 413);
     return json({ ok: false, error: 'invalid_json' }, 400);
@@ -217,6 +192,9 @@ export async function onRequestPost({ request, env }) {
     const result = await response.json();
     if (result.status?.code && Number(result.status.code) !== 200) {
       throw new Error('Zoho did not accept the message');
+    }
+    if (Number(result.status?.code) === 200) {
+      recordInquiry(request, env, input.measurement, fields.product);
     }
     return json({ ok: true });
   } catch (error) {
