@@ -30,7 +30,7 @@
   <link rel="alternate" hreflang="zh-CN" href="https://www.duopudun.com/zh/products/"><link rel="alternate" hreflang="en" href="https://www.duopudun.com/en/products/"><link rel="alternate" hreflang="fr" href="https://www.duopudun.com/fr/products/"><link rel="alternate" hreflang="id" href="https://www.duopudun.com/id/products/"><link rel="alternate" hreflang="ar" href="https://www.duopudun.com/ar/products/"><link rel="alternate" hreflang="zh-Hant" href="https://www.duopudun.com/zh-Hant/products/"><link rel="alternate" hreflang="es" href="https://www.duopudun.com/es/products/">
   <link rel="alternate" hreflang="x-default" href="https://www.duopudun.com/en/products/">
 <link rel="stylesheet" href="/_assets/preview-images.Cu2KgXMI.css">
-<link rel="stylesheet" href="/_assets/Layout.BpTFqjWX.css">
+<link rel="stylesheet" href="/_assets/Layout.PclNB3Eb.css">
 <style>img[data-astro-cid-shljrivk]{display:block;max-width:100%;height:auto}
 </style>
 <link rel="stylesheet" href="/_assets/products.DLGEQQvL.css"></head>
@@ -879,7 +879,7 @@
 </div>
 <aside class="inquiry-band" data-astro-cid-am7tunks><div class="container" data-astro-cid-am7tunks><div data-astro-cid-am7tunks><h2 data-astro-cid-am7tunks>尋找適合您的儲能解決方案？</h2><p data-astro-cid-am7tunks>聯絡我們，取得產品資料與選型建議。</p></div><a class="btn-primary" href="/zh-Hant/contact/" data-astro-cid-am7tunks>聯繫銷售团隊</a></div></aside>
 </div>
-<script type="module">const n=[...document.querySelectorAll("[data-series-index]")],d=[...document.querySelectorAll("[data-family]")],y=[...document.querySelectorAll("[data-pick],[data-row-pick]")],c=new Map,s=document.querySelector("#selection"),h=[...document.querySelectorAll("[data-compare]")],r=new Set;for(const o of n)for(const t of o.querySelectorAll("[data-plate]"))c.set(t.dataset.plate,o);function l(o,t){for(const e of o.querySelectorAll("[data-pick],[data-row-pick]"))e.setAttribute("aria-pressed",String((e.dataset.pick??e.dataset.rowPick)===t)),e.removeAttribute("aria-current");for(const e of o.querySelectorAll("[data-plate]"))e.hidden=e.dataset.plate!==t;for(const e of o.querySelectorAll("[data-row]"))e.classList.toggle("current",e.dataset.row===t)}function p(o){for(const t of n)t.hidden=t!==o;for(const t of d)t.dataset.family===o.id?t.setAttribute("aria-current","true"):t.removeAttribute("aria-current")}function u(){s.hidden=!r.size;const o=document.querySelector("[data-selection-link]");o.hidden=s.hidden,o.querySelector("bdi").textContent=r.size+" / 3",s.querySelector("h3 span").textContent=r.size+" / 3";for(const t of s.querySelectorAll("[data-column]"))t.hidden=!r.has(t.dataset.column);for(const t of h){const e=r.has(t.dataset.compare);t.hidden=!1,t.disabled=!e&&r.size>=3,t.setAttribute("aria-pressed",String(e)),t.querySelector("span").textContent=s.dataset[e?"remove":t.disabled?"full":"add"]}}function i(o=!1){const t=n.find(a=>!a.hidden),e=new URL(location.href);e.hash=t.id,e.searchParams.set("model",t.querySelector("[data-plate]:not([hidden])").dataset.plate),r.size?e.searchParams.set("compare",[...r].join(",")):e.searchParams.delete("compare"),o?history.pushState(null,"",e):history.replaceState(history.state,"",e)}function f(){const o=new URL(location.href),t=o.searchParams.get("model")?.toLowerCase()??"",e=n.find(a=>a.id===o.hash.slice(1))??c.get(t)??n[0];l(e,c.get(t)===e?t:e.dataset.default),p(e),r.clear();for(const a of(o.searchParams.get("compare")??"").split(","))c.has(a)&&r.size<3&&r.add(a);u()}for(const o of n)l(o,o.dataset.default);f();window.addEventListener("hashchange",f);window.addEventListener("popstate",f);for(const o of d)o.addEventListener("click",t=>{if(t.ctrlKey||t.metaKey||t.altKey||t.shiftKey)return;t.preventDefault();const e=n.find(m=>m.id===o.dataset.family),a=e.hidden;p(e),i(a),matchMedia("(max-width: 700px)").matches&&e.scrollIntoView({block:"start"})});for(const o of y){let t=function(){const a=c.get(e);l(a,e),i(),o.dataset.rowPick&&(a.querySelector('[data-pick="'+e+'"]')?.focus({preventScroll:!0}),a.scrollIntoView({block:"start"}))};const e=o.dataset.pick??o.dataset.rowPick;o.setAttribute("role","button"),o.setAttribute("aria-controls","plate-"+e),o.addEventListener("click",a=>{a.ctrlKey||a.metaKey||a.shiftKey||a.altKey||(a.preventDefault(),t())}),o.addEventListener("keydown",a=>{a.key===" "&&(a.preventDefault(),t())})}for(const o of h)o.addEventListener("click",()=>{const t=o.dataset.compare,e=!r.delete(t);if(e&&r.size<3&&r.add(t),u(),i(),e){const a=r.size===1?document.getElementById("series-nav"):s;a.setAttribute("tabindex","-1"),a.focus({preventScroll:!0}),a.scrollIntoView({block:"start"})}});for(const o of s.querySelectorAll("[data-remove-model]"))o.addEventListener("click",()=>{r.delete(o.dataset.removeModel),u(),i(),(s.querySelector("th:not([hidden]) button")??d.find(e=>e.hasAttribute("aria-current")))?.focus()});</script>
+<script type="module" src="/_assets/ProductsContent.astro_astro_type_script_index_0_lang.BOlATHD4.js"></script>
 
 </main>
 
@@ -1040,10 +1040,24 @@
       <span>「Duopudun」由惠州市多普盾儲能技術有限公司營運。</span>
       <nav class="footer-policy-links" aria-label="公共政策">
         <a href="/zh-Hant/privacy-policy/">隱私政策</a>
+        <button id="analytics-settings" type="button" aria-controls="analytics-choice" hidden>統計偏好</button>
         <a href="/zh-Hant/terms-of-service/">服務條款</a>
       </nav>
     </div>
   </div>
 </footer>
 <script type="module">const e=matchMedia("(max-width: 700px)");function t(){document.querySelectorAll(".footer-group").forEach(o=>o.open=!e.matches)}t();e.addEventListener("change",t);</script>
+<aside id="analytics-choice" aria-label="統計偏好" tabindex="-1" hidden data-astro-cid-jamsh6mc>
+  <div class="choice-inner" data-astro-cid-jamsh6mc>
+    <p data-astro-cid-jamsh6mc>
+      是否允許透過 Google 代碼管理工具使用 Google Analytics Cookie 統計產品瀏覽、資料下載和詢價提交情況？拒絕不影響使用，可在頁尾隨時變更。
+      <a href="/zh-Hant/privacy-policy/" data-astro-cid-jamsh6mc>隱私政策</a>
+    </p>
+    <div class="actions" data-astro-cid-jamsh6mc>
+      <button type="button" value="denied" data-astro-cid-jamsh6mc>拒絕</button>
+      <button type="button" value="granted" data-astro-cid-jamsh6mc>允許</button>
+    </div>
+  </div>
+</aside>
+<script type="module" src="/_assets/AnalyticsConsent.astro_astro_type_script_index_0_lang.DLnfOo3C.js"></script>
 </body></html>
