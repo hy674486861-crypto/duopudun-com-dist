@@ -7,6 +7,15 @@ const languages = new Set(['zh', 'zh-Hant', 'en', 'fr', 'es', 'ar', 'id']);
 const productEvents = new Set(['product_view', 'spec_download', 'inquiry_click']);
 const production = 'https://www.duopudun.com';
 
+export function validVitals(data) {
+  return data?.event==='vital' && languages.has(data.language) && sitePages.has(data.page)
+    && ['mobile','tablet','desktop'].includes(data.device)
+    && Object.keys(data).every(k=>['event','language','page','device','values'].includes(k))
+    && data.values && typeof data.values==='object' && Object.keys(data.values).length>0
+    && Object.entries(data.values).every(([key,n])=>['LCP','CLS','INP','load'].includes(key)
+      && Number.isSafeInteger(n) && n>=0 && n<=3600000);
+}
+
 export function validEvent(data) {
   if (!data || !languages.has(data.language) || typeof data.model !== 'string') return false;
   if (Object.keys(data).some(key => !['event', 'model', 'language', 'page', 'source', 'entry'].includes(key))) return false;
@@ -52,6 +61,19 @@ export function record(request, env, event, model, language, page, source, entry
     // Analytics Engine writes are non-blocking and must never change mail delivery.
     console.warn('site_metrics_write_failed');
   }
+}
+
+export function recordVitals(request, env, {language,page,device,values}) {
+  if (!env.SITE_METRICS || !sameSite(request) || isAutomated(request)) return;
+  const country = request.cf?.country;
+  const region = /^[A-Z]{2}$/.test(country ?? '') ? country : 'XX';
+  try {
+    for (const [name,value] of Object.entries(values)) {
+      env.SITE_METRICS.writeDataPoint({
+        indexes:['vital'], blobs:[name,region,language,page,device], doubles:[value],
+      });
+    }
+  } catch { console.warn('site_vitals_write_failed'); }
 }
 
 export function recordInquiry(request, env, measurement, product) {
