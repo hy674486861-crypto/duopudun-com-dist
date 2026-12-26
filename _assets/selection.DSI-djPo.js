@@ -1,0 +1,1 @@
+import{c as s}from"./catalog.BhOGzdL6.js";function n(){return s(new URLSearchParams(location.search).get("compare"))}function t(a,c){const r=[...c].join(","),e=new URL(a.href);if(r)e.searchParams.set("compare",r);else if(e.searchParams.has("compare"))e.searchParams.delete("compare");else return;a.href=e.pathname+e.search+e.hash}export{n as a,t as c};

@@ -1,0 +1,1 @@
+const r=["zh","en","fr","id","ar","zh-Hant","es"],e={zh:"zh",en:"en",fr:"fr",id:"id",ar:"ar","zh-Hant":"zh-Hant",es:"es"};function t(n){return`/${e[n]}`}const a=n=>`${t(n)}/`,c=n=>`${a(n)}products/`,h=(n,o,s)=>c(n)+"?model="+s+"&compare="+o.join(",")+"#selection";export{h as c,r as l};

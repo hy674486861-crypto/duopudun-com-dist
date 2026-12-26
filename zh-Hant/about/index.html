@@ -417,29 +417,7 @@
           </a>
         </div>
       </div>
-      <script type="module">
-        const r = document.querySelectorAll(".lang-option");
-
-        function c() {
-          const t = new URL(location.href);
-          for (const s of r) {
-            const o = new URL(s.href);
-            if (/\/contact\/?$/.test(t.pathname))
-              for (const e of ["product", "source", "topic", "policy"]) {
-                const a = t.searchParams.get(e);
-                a && o.searchParams.set(e, a)
-              }
-            if (/\/products\/?$/.test(t.pathname))
-              for (const e of ["model", "compare"]) {
-                const a = t.searchParams.get(e);
-                a ? o.searchParams.set(e, a) : o.searchParams.delete(e)
-              }
-            o.hash = t.hash, s.href = o.href
-          }
-        }
-        c();
-        document.querySelector(".lang-toggle")?.addEventListener("click", c);
-      </script>
+      <script type="module" src="/_assets/LanguageSwitcher.astro_astro_type_script_index_0_lang.DAWIZlBd.js"></script>
     </div>
   </header>
   <script type="module">
@@ -719,7 +697,7 @@
 
             </svg></summary>
           <strong>支援</strong>
-          <a href="/zh-Hant/blog/">儲能選購指南</a><a href="/zh-Hant/shipping-policy/">運輸政策</a><a href="/zh-Hant/warranty-policy/">保固政策</a><a href="/zh-Hant/return-refund-policy/">退換與退款政策</a><a href="/zh-Hant/contact/">24/7 全球技術支援</a>
+          <a href="/zh-Hant/blog/">儲能選型指南</a><a href="/zh-Hant/shipping-policy/">運輸政策</a><a href="/zh-Hant/warranty-policy/">保固政策</a><a href="/zh-Hant/return-refund-policy/">退換與退款政策</a><a href="/zh-Hant/contact/">24/7 全球技術支援</a>
         </details>
         <div class="footer-contact">
           <strong>聯繫我們</strong>
@@ -822,7 +800,7 @@
       </div>
     </div>
   </aside>
-  <script type="module" src="/_assets/AnalyticsConsent.astro_astro_type_script_index_0_lang.CkdGbvJp.js"></script>
+  <script type="module" src="/_assets/AnalyticsConsent.astro_astro_type_script_index_0_lang.CrylKU7Z.js"></script>
 </body>
 
 </html>

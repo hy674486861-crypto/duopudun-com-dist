@@ -192,7 +192,7 @@
       height: auto
     }
   </style>
-  <link rel="stylesheet" href="/_assets/products.C8odlBeZ.css">
+  <link rel="stylesheet" href="/_assets/products.r-FtcA-A.css">
 </head>
 
 <body>
@@ -249,29 +249,7 @@
           </a>
         </div>
       </div>
-      <script type="module">
-        const r = document.querySelectorAll(".lang-option");
-
-        function c() {
-          const t = new URL(location.href);
-          for (const s of r) {
-            const o = new URL(s.href);
-            if (/\/contact\/?$/.test(t.pathname))
-              for (const e of ["product", "source", "topic", "policy"]) {
-                const a = t.searchParams.get(e);
-                a && o.searchParams.set(e, a)
-              }
-            if (/\/products\/?$/.test(t.pathname))
-              for (const e of ["model", "compare"]) {
-                const a = t.searchParams.get(e);
-                a ? o.searchParams.set(e, a) : o.searchParams.delete(e)
-              }
-            o.hash = t.hash, s.href = o.href
-          }
-        }
-        c();
-        document.querySelector(".lang-toggle")?.addEventListener("click", c);
-      </script>
+      <script type="module" src="/_assets/LanguageSwitcher.astro_astro_type_script_index_0_lang.DAWIZlBd.js"></script>
     </div>
   </header>
   <script type="module">
@@ -334,7 +312,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M1</bdi></h3>
+                  <h3 id="model-m1" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M1</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -354,17 +332,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=m1&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M1</bdi> · 立即询价</a><a data-details href="/zh/products/m1/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="m1" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-m1" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/m1/" aria-label="查看详情 · M1" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=m1&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · M1" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="m1" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-m2" data-plate="m2" hidden data-astro-cid-ajudfj5h>
@@ -372,7 +353,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M2</bdi></h3>
+                  <h3 id="model-m2" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M2</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -392,17 +373,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=m2&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M2</bdi> · 立即询价</a><a data-details href="/zh/products/m2/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="m2" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-m2" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/m2/" aria-label="查看详情 · M2" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=m2&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · M2" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="m2" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-m3" data-plate="m3" hidden data-astro-cid-ajudfj5h>
@@ -410,7 +394,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M3</bdi></h3>
+                  <h3 id="model-m3" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M3</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -430,17 +414,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=m3&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M3</bdi> · 立即询价</a><a data-details href="/zh/products/m3/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="m3" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-m3" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/m3/" aria-label="查看详情 · M3" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=m3&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · M3" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="m3" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-m4" data-plate="m4" hidden data-astro-cid-ajudfj5h>
@@ -448,7 +435,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M4</bdi></h3>
+                  <h3 id="model-m4" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M4</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -468,17 +455,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=m4&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>M4</bdi> · 立即询价</a><a data-details href="/zh/products/m4/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="m4" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-m4" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/m4/" aria-label="查看详情 · M4" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=m4&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · M4" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="m4" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
             </div>
@@ -540,7 +530,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>A8</bdi></h3>
+                  <h3 id="model-a8" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>A8</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -560,17 +550,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=a8&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>A8</bdi> · 立即询价</a><a data-details href="/zh/products/a8/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="a8" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-a8" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/a8/" aria-label="查看详情 · A8" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=a8&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · A8" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="a8" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-t10" data-plate="t10" hidden data-astro-cid-ajudfj5h>
@@ -578,7 +571,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T10</bdi></h3>
+                  <h3 id="model-t10" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T10</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -598,17 +591,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=t10&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T10</bdi> · 立即询价</a><a data-details href="/zh/products/t10/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="t10" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-t10" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/t10/" aria-label="查看详情 · T10" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=t10&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · T10" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="t10" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-t15" data-plate="t15" hidden data-astro-cid-ajudfj5h>
@@ -616,7 +612,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T15</bdi></h3>
+                  <h3 id="model-t15" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T15</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -636,17 +632,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=t15&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T15</bdi> · 立即询价</a><a data-details href="/zh/products/t15/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="t15" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-t15" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/t15/" aria-label="查看详情 · T15" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=t15&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · T15" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="t15" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-e2" data-plate="e2" hidden data-astro-cid-ajudfj5h>
@@ -654,7 +653,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>E2</bdi></h3>
+                  <h3 id="model-e2" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>E2</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -670,17 +669,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=e2&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>E2</bdi> · 立即询价</a><a data-details href="/zh/products/e2/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="e2" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-e2" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/e2/" aria-label="查看详情 · E2" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=e2&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · E2" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="e2" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-e5" data-plate="e5" hidden data-astro-cid-ajudfj5h>
@@ -688,7 +690,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>E5</bdi></h3>
+                  <h3 id="model-e5" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>E5</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -708,17 +710,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=e5&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>E5</bdi> · 立即询价</a><a data-details href="/zh/products/e5/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="e5" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-e5" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/e5/" aria-label="查看详情 · E5" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=e5&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · E5" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="e5" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-a5" data-plate="a5" hidden data-astro-cid-ajudfj5h>
@@ -726,7 +731,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>A5</bdi></h3>
+                  <h3 id="model-a5" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>A5</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -746,17 +751,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=a5&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>A5</bdi> · 立即询价</a><a data-details href="/zh/products/a5/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="a5" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-a5" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/a5/" aria-label="查看详情 · A5" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=a5&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · A5" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="a5" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-q5" data-plate="q5" hidden data-astro-cid-ajudfj5h>
@@ -764,7 +772,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>Q5</bdi></h3>
+                  <h3 id="model-q5" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>Q5</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -784,17 +792,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=q5&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>Q5</bdi> · 立即询价</a><a data-details href="/zh/products/q5/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="q5" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-q5" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/q5/" aria-label="查看详情 · Q5" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=q5&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · Q5" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="q5" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
             </div>
@@ -875,7 +886,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T15Pro</bdi></h3>
+                  <h3 id="model-t15pro" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T15Pro</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -895,17 +906,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=t15pro&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T15Pro</bdi> · 立即询价</a><a data-details href="/zh/products/t15pro/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="t15pro" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-t15pro" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/t15pro/" aria-label="查看详情 · T15Pro" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=t15pro&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · T15Pro" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="t15pro" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-t30" data-plate="t30" hidden data-astro-cid-ajudfj5h>
@@ -913,7 +927,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T30</bdi></h3>
+                  <h3 id="model-t30" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T30</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -933,17 +947,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=t30&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T30</bdi> · 立即询价</a><a data-details href="/zh/products/t30/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="t30" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-t30" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/t30/" aria-label="查看详情 · T30" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=t30&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · T30" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="t30" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-t45" data-plate="t45" hidden data-astro-cid-ajudfj5h>
@@ -951,7 +968,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T45</bdi></h3>
+                  <h3 id="model-t45" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T45</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -971,17 +988,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=t45&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T45</bdi> · 立即询价</a><a data-details href="/zh/products/t45/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="t45" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-t45" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/t45/" aria-label="查看详情 · T45" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=t45&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · T45" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="t45" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-t60" data-plate="t60" hidden data-astro-cid-ajudfj5h>
@@ -989,7 +1009,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T60</bdi></h3>
+                  <h3 id="model-t60" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T60</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -1009,17 +1029,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=t60&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>T60</bdi> · 立即询价</a><a data-details href="/zh/products/t60/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="t60" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-t60" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/t60/" aria-label="查看详情 · T60" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=t60&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · T60" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="t60" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-k15" data-plate="k15" hidden data-astro-cid-ajudfj5h>
@@ -1027,7 +1050,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K15</bdi></h3>
+                  <h3 id="model-k15" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K15</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -1047,17 +1070,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=k15&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K15</bdi> · 立即询价</a><a data-details href="/zh/products/k15/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="k15" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-k15" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/k15/" aria-label="查看详情 · K15" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=k15&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · K15" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="k15" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-k16" data-plate="k16" hidden data-astro-cid-ajudfj5h>
@@ -1065,7 +1091,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K16</bdi></h3>
+                  <h3 id="model-k16" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K16</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -1085,17 +1111,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=k16&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K16</bdi> · 立即询价</a><a data-details href="/zh/products/k16/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="k16" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-k16" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/k16/" aria-label="查看详情 · K16" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=k16&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · K16" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="k16" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-k30" data-plate="k30" data-astro-cid-ajudfj5h>
@@ -1103,7 +1132,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K30</bdi></h3>
+                  <h3 id="model-k30" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K30</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -1123,17 +1152,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=k30&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K30</bdi> · 立即询价</a><a data-details href="/zh/products/k30/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="k30" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-k30" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/k30/" aria-label="查看详情 · K30" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=k30&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · K30" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="k30" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-k32" data-plate="k32" hidden data-astro-cid-ajudfj5h>
@@ -1141,7 +1173,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K32</bdi></h3>
+                  <h3 id="model-k32" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K32</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -1161,17 +1193,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=k32&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K32</bdi> · 立即询价</a><a data-details href="/zh/products/k32/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="k32" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-k32" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/k32/" aria-label="查看详情 · K32" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=k32&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · K32" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="k32" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-k45" data-plate="k45" hidden data-astro-cid-ajudfj5h>
@@ -1179,7 +1214,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K45</bdi></h3>
+                  <h3 id="model-k45" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K45</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -1199,17 +1234,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=k45&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K45</bdi> · 立即询价</a><a data-details href="/zh/products/k45/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="k45" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-k45" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/k45/" aria-label="查看详情 · K45" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=k45&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · K45" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="k45" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-k60" data-plate="k60" hidden data-astro-cid-ajudfj5h>
@@ -1217,7 +1255,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K60</bdi></h3>
+                  <h3 id="model-k60" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K60</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -1237,17 +1275,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=k60&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>K60</bdi> · 立即询价</a><a data-details href="/zh/products/k60/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="k60" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-k60" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/k60/" aria-label="查看详情 · K60" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=k60&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · K60" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="k60" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
             </div>
@@ -1353,7 +1394,7 @@
 
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>D5</bdi></h3>
+                  <h3 id="model-d5" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>D5</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -1365,17 +1406,20 @@
                     </div>
                   </dl>
                   <p class="note" data-astro-cid-ajudfj5h>D5 为直流电池，交流家电需搭配兼容的外置逆变器。</p>
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=d5&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>D5</bdi> · 立即询价</a><a data-details href="/zh/products/d5/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="d5" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-d5" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/d5/" aria-label="查看详情 · D5" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=d5&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · D5" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="d5" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
             </div>
@@ -1395,7 +1439,7 @@
                   <figcaption data-astro-cid-ajudfj5h>H6050 / H6030</figcaption>
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>H6050</bdi></h3>
+                  <h3 id="model-h6050" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>H6050</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -1411,17 +1455,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=h6050&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>H6050</bdi> · 立即询价</a><a data-details href="/zh/products/h6050/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="h6050" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-h6050" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/h6050/" aria-label="查看详情 · H6050" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=h6050&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · H6050" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="h6050" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
               <article id="plate-h6030" data-plate="h6030" hidden data-astro-cid-ajudfj5h>
@@ -1429,7 +1476,7 @@
                   <figcaption data-astro-cid-ajudfj5h>H6050 / H6030</figcaption>
                 </figure>
                 <div class="spec" data-astro-cid-ajudfj5h>
-                  <h3 data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>H6030</bdi></h3>
+                  <h3 id="model-h6030" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>H6030</bdi></h3>
                   <dl data-astro-cid-ajudfj5h>
                     <div data-astro-cid-ajudfj5h>
                       <dt data-astro-cid-ajudfj5h>电池容量</dt>
@@ -1445,17 +1492,20 @@
                     </div>
                   </dl>
 
-                  <div class="actions" data-astro-cid-ajudfj5h><a class="btn-primary" data-ask href="/zh/contact/?product=h6030&amp;source=%2Fzh%2Fproducts%2F" data-astro-cid-ajudfj5h><bdi data-astro-cid-ajudfj5h>H6030</bdi> · 立即询价</a><a data-details href="/zh/products/h6030/" data-astro-cid-ajudfj5h>查看详情</a></div>
-                  <button type="button" data-compare="h6030" aria-pressed="false" hidden data-astro-cid-ajudfj5h>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M5 12h14"></path>
-                      <path d="M12 5v14"></path>
+                  <div class="actions" role="group" aria-labelledby="model-h6030" data-astro-cid-ajudfj5h>
+                    <a class="btn-primary" data-details href="/zh/products/h6030/" aria-label="查看详情 · H6030" data-astro-cid-ajudfj5h>查看详情</a>
+                    <a class="btn-outline" data-ask href="/zh/contact/?product=h6030&amp;source=%2Fzh%2Fproducts%2F" aria-label="立即询价 · H6030" data-astro-cid-ajudfj5h>立即询价</a>
+                    <button type="button" data-compare="h6030" aria-pressed="false" aria-controls="selection" hidden data-astro-cid-ajudfj5h>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M5 12h14"></path>
+                        <path d="M12 5v14"></path>
 
-                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
-                      <path d="M20 6 9 17l-5-5"></path>
+                      </svg><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" data-astro-cid-ajudfj5h="true">
+                        <path d="M20 6 9 17l-5-5"></path>
 
-                    </svg><span data-astro-cid-ajudfj5h>加入对比</span>
-                  </button>
+                      </svg><span data-astro-cid-ajudfj5h>加入对比</span>
+                    </button>
+                  </div>
                 </div>
               </article>
             </div>
@@ -1495,8 +1545,19 @@
         <section id="selection" hidden aria-labelledby="comparison-title" data-add="加入对比" data-remove="移出对比" data-full="已选 3 款" data-astro-cid-p3ojbzyo>
           <div class="top" data-astro-cid-p3ojbzyo>
             <h3 id="comparison-title" data-astro-cid-p3ojbzyo>已选型号对比 <span aria-live="polite" data-astro-cid-p3ojbzyo></span></h3>
-            <a href="#series-nav" data-astro-cid-p3ojbzyo>选择其他型号</a>
+            <div class="tools" data-astro-cid-p3ojbzyo>
+              <a href="#series-nav" data-astro-cid-p3ojbzyo>选择其他型号</a>
+              <button type="button" data-copy-selection title="复制型号对比链接" aria-label="复制型号对比链接" data-astro-cid-p3ojbzyo>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+
+                </svg>
+              </button>
+            </div>
           </div>
+          <span class="copy-status" role="status" data-copied="对比链接已复制" data-astro-cid-p3ojbzyo></span>
+          <input type="text" id="selection-url" dir="ltr" aria-label="复制型号对比链接" readonly hidden data-astro-cid-p3ojbzyo>
           <table aria-labelledby="comparison-title" data-astro-cid-p3ojbzyo>
             <thead data-astro-cid-p3ojbzyo>
               <tr data-astro-cid-p3ojbzyo>
@@ -1885,6 +1946,249 @@
                 <td data-column="h6050" hidden data-astro-cid-p3ojbzyo><bdi data-astro-cid-p3ojbzyo>IP54</bdi></td>
                 <td data-column="h6030" hidden data-astro-cid-p3ojbzyo><bdi data-astro-cid-p3ojbzyo>IP54</bdi></td>
               </tr>
+              <tr data-astro-cid-p3ojbzyo>
+                <th scope="row" data-astro-cid-p3ojbzyo>资料 <bdi data-astro-cid-p3ojbzyo>EN</bdi></th>
+                <td data-column="m1" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="m1" href="/uploads/products/m1/2027/spec.pdf" download="M1-EN.pdf" title="下载英文规格表" aria-label="M1 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="m2" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="m2" href="/uploads/products/m2/2027/spec.pdf" download="M2-EN.pdf" title="下载英文规格表" aria-label="M2 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="m3" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="m3" href="/uploads/products/m3/2027/spec.webp" download="M3-EN.webp" title="下载英文规格表" aria-label="M3 · 下载英文规格表 · WEBP" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>WEBP</bdi>
+                  </a>
+                </td>
+                <td data-column="m4" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="m4" href="/uploads/products/m4/2027/spec.webp" download="M4-EN.webp" title="下载英文规格表" aria-label="M4 · 下载英文规格表 · WEBP" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>WEBP</bdi>
+                  </a>
+                </td>
+                <td data-column="a8" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="a8" href="/uploads/products/a8/2027/spec.pdf" download="A8-EN.pdf" title="下载英文规格表" aria-label="A8 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="t10" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="t10" href="/uploads/products/t10/2027/spec.pdf" download="T10-EN.pdf" title="下载英文规格表" aria-label="T10 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="t15" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="t15" href="/uploads/products/t15/2027/spec.pdf" download="T15-EN.pdf" title="下载英文规格表" aria-label="T15 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="e2" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="e2" href="/uploads/products/e2/2027/spec.pdf" download="E2-EN.pdf" title="下载英文规格表" aria-label="E2 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="e5" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="e5" href="/uploads/products/e5/2027/spec.pdf" download="E5-EN.pdf" title="下载英文规格表" aria-label="E5 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="a5" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="a5" href="/uploads/products/a5/2027/spec.pdf" download="A5-EN.pdf" title="下载英文规格表" aria-label="A5 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="q5" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="q5" href="/uploads/products/q5/2027/spec.pdf" download="Q5-EN.pdf" title="下载英文规格表" aria-label="Q5 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="t15pro" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="t15pro" href="/uploads/products/t15pro/2027/spec.pdf" download="T15Pro-EN.pdf" title="下载英文规格表" aria-label="T15Pro · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="t30" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="t30" href="/uploads/products/t30/2027/spec.pdf" download="T30-EN.pdf" title="下载英文规格表" aria-label="T30 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="t45" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="t45" href="/uploads/products/t45/2027/spec.pdf" download="T45-EN.pdf" title="下载英文规格表" aria-label="T45 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="t60" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="t60" href="/uploads/products/t60/2027/spec.pdf" download="T60-EN.pdf" title="下载英文规格表" aria-label="T60 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="k15" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="k15" href="/uploads/products/k15/2027/spec.pdf" download="K15-EN.pdf" title="下载英文规格表" aria-label="K15 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="k16" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="k16" href="/uploads/products/k16/2027/spec.pdf" download="K16-EN.pdf" title="下载英文规格表" aria-label="K16 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="k30" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="k30" href="/uploads/products/k30/2027/spec.pdf" download="K30-EN.pdf" title="下载英文规格表" aria-label="K30 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="k32" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="k32" href="/uploads/products/k32/2027/overview.webp" download="K32-overview-EN.webp" title="下载英文技术概览" aria-label="K32 · 下载英文技术概览 · WEBP" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>概览</bdi>
+                  </a>
+                </td>
+                <td data-column="k45" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="k45" href="/uploads/products/k45/2027/spec.pdf" download="K45-EN.pdf" title="下载英文规格表" aria-label="K45 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="k60" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="k60" href="/uploads/products/k60/2027/spec.pdf" download="K60-EN.pdf" title="下载英文规格表" aria-label="K60 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="d5" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="d5" href="/uploads/products/d5/2027/spec.pdf" download="D5-EN.pdf" title="下载英文规格表" aria-label="D5 · 下载英文规格表 · PDF" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>PDF</bdi>
+                  </a>
+                </td>
+                <td data-column="h6050" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="h6050" href="/uploads/products/h6050/2027/overview.webp" download="H6050-overview-EN.webp" title="下载英文技术概览" aria-label="H6050 · 下载英文技术概览 · WEBP" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>概览</bdi>
+                  </a>
+                </td>
+                <td data-column="h6030" hidden data-astro-cid-p3ojbzyo>
+                  <a class="sheet" data-model="h6030" href="/uploads/products/h6030/2027/overview.webp" download="H6030-overview-EN.webp" title="下载英文技术概览" aria-label="H6030 · 下载英文技术概览 · WEBP" data-astro-cid-p3ojbzyo>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true" data-astro-cid-p3ojbzyo="true">
+                      <path d="M12 15V3"></path>
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <path d="m7 10 5 5 5-5"></path>
+
+                    </svg><bdi data-astro-cid-p3ojbzyo>概览</bdi>
+                  </a>
+                </td>
+              </tr>
             </tbody>
             <tfoot data-astro-cid-p3ojbzyo>
               <tr data-astro-cid-p3ojbzyo>
@@ -1945,7 +2249,7 @@
         </div>
       </aside>
     </div>
-    <script type="module" src="/_assets/ProductsContent.astro_astro_type_script_index_0_lang.B9dGs0XX.js"></script>
+    <script type="module" src="/_assets/ProductsContent.astro_astro_type_script_index_0_lang.kK-9ed2j.js"></script>
 
   </main>
 
@@ -2042,7 +2346,7 @@
 
             </svg></summary>
           <strong>支持</strong>
-          <a href="/zh/blog/">储能选购指南</a><a href="/zh/shipping-policy/">运输政策</a><a href="/zh/warranty-policy/">保修政策</a><a href="/zh/return-refund-policy/">退换与退款政策</a><a href="/zh/contact/">24/7 全球技术支持</a>
+          <a href="/zh/blog/">储能选型指南</a><a href="/zh/shipping-policy/">运输政策</a><a href="/zh/warranty-policy/">保修政策</a><a href="/zh/return-refund-policy/">退换与退款政策</a><a href="/zh/contact/">24/7 全球技术支持</a>
         </details>
         <div class="footer-contact">
           <strong>联系我们</strong>
@@ -2145,7 +2449,7 @@
       </div>
     </div>
   </aside>
-  <script type="module" src="/_assets/AnalyticsConsent.astro_astro_type_script_index_0_lang.CkdGbvJp.js"></script>
+  <script type="module" src="/_assets/AnalyticsConsent.astro_astro_type_script_index_0_lang.CrylKU7Z.js"></script>
 </body>
 
 </html>

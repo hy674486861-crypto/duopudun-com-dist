@@ -216,29 +216,7 @@
           </a>
         </div>
       </div>
-      <script type="module">
-        const r = document.querySelectorAll(".lang-option");
-
-        function c() {
-          const t = new URL(location.href);
-          for (const s of r) {
-            const o = new URL(s.href);
-            if (/\/contact\/?$/.test(t.pathname))
-              for (const e of ["product", "source", "topic", "policy"]) {
-                const a = t.searchParams.get(e);
-                a && o.searchParams.set(e, a)
-              }
-            if (/\/products\/?$/.test(t.pathname))
-              for (const e of ["model", "compare"]) {
-                const a = t.searchParams.get(e);
-                a ? o.searchParams.set(e, a) : o.searchParams.delete(e)
-              }
-            o.hash = t.hash, s.href = o.href
-          }
-        }
-        c();
-        document.querySelector(".lang-toggle")?.addEventListener("click", c);
-      </script>
+      <script type="module" src="/_assets/LanguageSwitcher.astro_astro_type_script_index_0_lang.DAWIZlBd.js"></script>
     </div>
   </header>
   <script type="module">
@@ -467,7 +445,7 @@
 
             </svg></summary>
           <strong>Soporte</strong>
-          <a href="/es/blog/">Guías de compra</a><a href="/es/shipping-policy/">Política de envío</a><a href="/es/warranty-policy/">Política de garantía</a><a href="/es/return-refund-policy/">Política de devoluciones y reembolsos</a><a href="/es/contact/">Soporte global 24/7</a>
+          <a href="/es/blog/">Guía de dimensionamiento</a><a href="/es/shipping-policy/">Política de envío</a><a href="/es/warranty-policy/">Política de garantía</a><a href="/es/return-refund-policy/">Política de devoluciones y reembolsos</a><a href="/es/contact/">Soporte global 24/7</a>
         </details>
         <div class="footer-contact">
           <strong>Contacto</strong>
@@ -570,7 +548,7 @@
       </div>
     </div>
   </aside>
-  <script type="module" src="/_assets/AnalyticsConsent.astro_astro_type_script_index_0_lang.CkdGbvJp.js"></script>
+  <script type="module" src="/_assets/AnalyticsConsent.astro_astro_type_script_index_0_lang.CrylKU7Z.js"></script>
 </body>
 
 </html>
