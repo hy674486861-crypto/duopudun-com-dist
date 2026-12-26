@@ -1,6 +1,7 @@
 import { modelOrder } from './models.js';
 import { isAutomated } from './traffic.js';
 import { contentPages, sitePages } from './pages.js';
+import { validSource } from './sources.js';
 
 const languages = new Set(['zh', 'zh-Hant', 'en', 'fr', 'es', 'ar', 'id']);
 const productEvents = new Set(['product_view', 'spec_download', 'inquiry_click']);
@@ -8,8 +9,13 @@ const production = 'https://www.duopudun.com';
 
 export function validEvent(data) {
   if (!data || !languages.has(data.language) || typeof data.model !== 'string') return false;
-  if (Object.keys(data).some(key => !['event', 'model', 'language', 'page'].includes(key))) return false;
+  if (Object.keys(data).some(key => !['event', 'model', 'language', 'page', 'source', 'entry'].includes(key))) return false;
   const { event, model } = data;
+  if (data.source !== undefined && !validSource(data.source)) return false;
+  const view = event === 'page_view' || event === 'product_view';
+  if (view && data.source !== undefined) {
+    if (typeof data.entry !== 'boolean' || (data.entry && data.source === 'unattributed')) return false;
+  } else if (data.entry !== undefined) return false;
   if (data.page !== undefined) {
     if (event === 'page_view') {
       if (!contentPages.has(data.page)) return false;
@@ -29,15 +35,18 @@ export function sameSite(request) {
   return new URL(request.url).origin === production && request.headers.get('Origin') === production;
 }
 
-export function record(request, env, event, model, language, page) {
+export function record(request, env, event, model, language, page, source, entry = false) {
   if (!env.SITE_METRICS || !sameSite(request) || isAutomated(request)) return;
   const country = request.cf?.country;
   const region = /^[A-Z]{2}$/.test(country ?? '') ? country : 'XX';
   try {
+    const blobs = [model || 'none', region, language];
+    if (sitePages.has(page) || validSource(source)) blobs.push(sitePages.has(page) ? page : '');
+    if (validSource(source)) blobs.push(source, entry ? 'entry' : '');
     // Keep high-volume views and rare conversions in separate sampling groups.
     env.SITE_METRICS.writeDataPoint({
       indexes: [event],
-      blobs: [model || 'none', region, language, ...(sitePages.has(page) ? [page] : [])],
+      blobs,
     });
   } catch {
     // Analytics Engine writes are non-blocking and must never change mail delivery.
@@ -51,5 +60,5 @@ export function recordInquiry(request, env, measurement, product) {
   const id = product.toLowerCase();
   const model = modelOrder.includes(id) ? id : '';
   const event = measurement.kind === 'policy' ? 'policy_inquiry' : 'generate_lead';
-  record(request, env, event, model, measurement.language, measurement.page);
+  record(request, env, event, model, measurement.language, measurement.page, measurement.source);
 }
