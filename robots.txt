@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://duopudun.com/sitemap.xml
+Sitemap: https://www.duopudun.com/sitemap.xml
