@@ -73,7 +73,7 @@ function validateFields(input) {
     fields[key] = value;
   }
 
-  if (!fields.name || !fields.email || !fields.country || !fields.whatsapp || !fields.message) return null;
+  if (!fields.name || !fields.email || !fields.country || !fields.message) return null;
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(fields.email)) return null;
   return fields;
 }
