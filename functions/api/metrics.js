@@ -16,6 +16,6 @@ export async function onRequestPost({ request, env }) {
   }
   if (!validEvent(data)) return empty(400);
   const model = data.event === 'compare_models' ? data.model.split(',').sort().join(',') : data.model;
-  record(request, env, data.event, model, data.language);
+  record(request, env, data.event, model, data.language, data.page);
   return empty(204);
 }
